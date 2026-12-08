@@ -39,9 +39,9 @@
 		<meta property="file-as" refines="#fulltitle">Last and First Men</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Science Fiction</dc:subject>
-		<dc:subject id="subject-2">Human beings in literature</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
+		<dc:subject id="subject-2">Human beings in literature</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh94006112</meta>
 		<meta property="schema:genre">Science Fiction</meta>
